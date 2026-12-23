@@ -1,2 +1,2 @@
 # AlvPS1
-Work-in-progress PlayStation 1 emulator for Android by ÁlvaroStudio. BIOS and games are not included.
+(Incompleto espere unos días para que la aplicación se complete) PlayStation 1 emulator for Android by ÁlvaroStudio. BIOS and games are not included.
